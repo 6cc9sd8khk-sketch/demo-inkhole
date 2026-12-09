@@ -25,6 +25,18 @@ p{margin:0}a{color:inherit}
 .hero .row p{max-width:420px;color:var(--mut)}
 .btn{display:inline-flex;align-items:center;gap:12px;background:var(--acid);color:#000;padding:18px 26px;text-decoration:none;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:13px;border:0;cursor:pointer;font-family:inherit;transition:transform .2s}
 .btn:hover{transform:translate(-3px,-3px);box-shadow:3px 3px 0 var(--ink)}
+.hero .bgp{position:absolute;right:0;top:0;width:52%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(.75);-webkit-mask:linear-gradient(90deg,transparent,#000 45%);mask:linear-gradient(90deg,transparent,#000 45%)}
+.hero .w{position:relative;z-index:1}
+.works{display:grid;grid-template-columns:1.1fr .8fr 1fr .7fr;gap:14px;align-items:start}
+.works figure{margin:0;position:relative;overflow:hidden;border:1px solid var(--line)}
+.works figure:nth-child(1){aspect-ratio:4/5}.works figure:nth-child(2){aspect-ratio:3/4.6;margin-top:90px}.works figure:nth-child(3){aspect-ratio:1}.works figure:nth-child(4){aspect-ratio:3/5;margin-top:40px}
+.works img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.1);transition:filter .5s,transform .8s}
+.works figure:hover img{filter:none;transform:scale(1.05)}
+.works figcaption{position:absolute;left:0;bottom:0;background:var(--acid);color:#000;font-size:11px;padding:6px 10px;text-transform:uppercase;letter-spacing:.06em}
+.art .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.art .ph b{z-index:1;background:#000;padding:4px 6px}
+.art .ph i{position:absolute;right:-18px;bottom:-18px;width:44%;aspect-ratio:1;border:1px solid var(--acid);overflow:hidden;z-index:1}
+.art .ph i img{filter:none}
 .spin{position:absolute;right:4%;top:16%;width:min(32vw,360px);animation:sp 26s linear infinite;opacity:.9}
 @keyframes sp{to{transform:rotate(360deg)}}
 .marq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:'Dela Gothic One';font-size:22px;text-transform:uppercase}
@@ -85,13 +97,13 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .mbox .x{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--ink);font-size:24px;cursor:pointer}
 .mbox .mi{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px}
 .rv{opacity:0;transform:translateY(30px);transition:.8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:900px){.bar nav{display:none}.gal{grid-template-columns:repeat(2,1fr)}.prc,.art,.book,.care{grid-template-columns:1fr}.spin{width:44vw;top:12%}section{padding:72px 0}.care div{min-height:auto;gap:14px}.two{grid-template-columns:1fr}}
+@media(max-width:900px){.hero .bgp{width:100%;opacity:.55;-webkit-mask:linear-gradient(180deg,#000 30%,transparent);mask:linear-gradient(180deg,#000 30%,transparent)}.works{grid-template-columns:1fr 1fr}.works figure{margin-top:0!important}.art .ph i{right:8px;bottom:8px}.bar nav{display:none}.gal{grid-template-columns:repeat(2,1fr)}.prc,.art,.book,.care{grid-template-columns:1fr}.spin{width:44vw;top:12%}section{padding:72px 0}.care div{min-height:auto;gap:14px}.two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="bar"><a class="logo" href="#">INKHOLE</a><nav><a href="#flash">Флэш</a><a href="#price">Цены</a><a href="#artist">Мастер</a><a href="#care">Уход</a></nav><a href="#book">Запись ↘</a></div>
 
-<header class="hero"><div class="w">
+<header class="hero"><img class="bgp" src="img/p11.webp" alt=""><div class="w">
   <svg class="spin" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs><text font-family="JetBrains Mono" font-size="13" fill="#C6FF00" letter-spacing="4"><textPath href="#c">BLACKWORK · GRAPHIC · FLASH · NOVI SAD · BLACKWORK · GRAPHIC ·</textPath></text><path d="M100 70 L108 96 L134 100 L108 104 L100 130 L92 104 L66 100 L92 96Z" fill="#EDEDE6"/></svg>
   <h1>Ink<span>hole</span></h1>
   <div class="row"><p>Тату-студия в Нови-Саде. Графика, блэкворк и флэш-эскизы, которые существуют в одном экземпляре.</p><a class="btn" href="#book">Записаться на сеанс →</a></div>
@@ -114,8 +126,17 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
 </div></section>
 
+<section id="works" style="padding-top:0"><div class="w">
+  <div class="sh rv"><h2>Работы</h2><p>Свежее из студии. Наведите, чтобы увидеть в цвете.</p></div>
+  <div class="works">
+    <figure class="rv"><img src="img/p12.webp" alt="Татуировка на руке" loading="lazy"><figcaption>Олд-скул · рукав</figcaption></figure>
+    <figure class="rv"><img src="img/p6.webp" alt="Процесс" loading="lazy"><figcaption>Графика · 3 ч</figcaption></figure>
+    <figure class="rv"><img src="img/p3.webp" alt="Цветная работа" loading="lazy"><figcaption>Орнамент</figcaption></figure>
+    <figure class="rv"><img src="img/p7.webp" alt="Сеанс" loading="lazy"><figcaption>Лайнворк</figcaption></figure>
+  </div>
+</div></section>
 <section id="artist"><div class="w art">
-  <div class="ph rv"><b>[ МАСТЕР ]</b><svg viewBox="0 0 100 120"><circle cx="50" cy="38" r="20"/><path d="M14 118 C18 80 34 68 50 68 S82 80 86 118"/><path d="M38 34h6M56 34h6M44 48c4 3 8 3 12 0"/></svg></div>
+  <div class="ph rv"><img src="img/p10.webp" alt="Мастер за работой" loading="lazy"><b>[ МАСТЕР ]</b><i><img src="img/p9.webp" alt="Рабочее место" loading="lazy"></i></div>
   <div class="rv"><h2>Марко<br>«Ink» Петров</h2>
     <p>Бью графику и блэкворк с 2014 года. Вдохновляюсь гравюрами, ботаникой и старыми журналами. Не копирую чужие работы — каждый эскиз рисуется с нуля.</p>
     <p>Работаю один, по записи. Студия на втором этаже в центре, рядом с Дунайским парком.</p>
