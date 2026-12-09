@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INKHOLE — тату-студия, Нови-Сад</title>
+<meta name="description" content="Графика, блэкворк и флэш-тату. Запись онлайн, эскиз под вас.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B0B;--ink:#EDEDE6;--mut:#8A8A82;--acid:#C6FF00;--line:#2A2A28}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 'JetBrains Mono',monospace;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:'Dela Gothic One',sans-serif;font-weight:400;margin:0;line-height:.95;text-transform:uppercase}
+p{margin:0}a{color:inherit}
+.w{max-width:1320px;margin:0 auto;padding:0 20px}
+::selection{background:var(--acid);color:#000}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;mix-blend-mode:difference;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.bar a{text-decoration:none}.bar nav{display:flex;gap:22px}
+.logo{font-family:'Dela Gothic One';font-size:20px;letter-spacing:0}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:100px 0 28px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(64px,17vw,270px);letter-spacing:-.02em}
+.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.hero .row{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+.hero .row p{max-width:420px;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--acid);color:#000;padding:18px 26px;text-decoration:none;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:13px;border:0;cursor:pointer;font-family:inherit;transition:transform .2s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:3px 3px 0 var(--ink)}
+.spin{position:absolute;right:4%;top:16%;width:min(32vw,360px);animation:sp 26s linear infinite;opacity:.9}
+@keyframes sp{to{transform:rotate(360deg)}}
+.marq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:'Dela Gothic One';font-size:22px;text-transform:uppercase}
+.marq div{display:inline-block;animation:mq 22s linear infinite}
+.marq span{margin:0 24px}.marq i{color:var(--acid);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:110px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.sh h2{font-size:clamp(44px,7vw,110px)}
+.sh p{color:var(--mut);max-width:360px}
+.flt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.flt button{font:inherit;font-size:12px;text-transform:uppercase;letter-spacing:.08em;background:none;color:var(--ink);border:1px solid var(--line);padding:10px 16px;cursor:pointer}
+.flt button.on{background:var(--ink);color:#000}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.fl{background:var(--bg);aspect-ratio:1;position:relative;cursor:pointer;overflow:hidden}
+.fl svg{position:absolute;inset:14%;width:72%;height:72%;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s,stroke .3s}
+.fl:hover svg{transform:scale(1.07) rotate(-3deg);stroke:var(--acid)}
+.fl .cap{position:absolute;left:12px;bottom:10px;right:12px;display:flex;justify-content:space-between;font-size:11px;text-transform:uppercase;color:var(--mut)}
+.fl .st{position:absolute;top:10px;right:10px;font-size:10px;padding:3px 7px;background:var(--acid);color:#000;text-transform:uppercase}
+.fl.hide{display:none}
+.fl.sold .st{background:var(--mut)}
+.prc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pr{border:1px solid var(--line);padding:30px;display:flex;flex-direction:column;gap:18px;transition:border-color .3s}
+.pr:hover{border-color:var(--acid)}
+.pr h3{font-size:32px}.pr .n{font-family:'Dela Gothic One';font-size:54px;color:var(--acid)}
+.pr .n small{font-family:'JetBrains Mono';font-size:13px;color:var(--mut)}
+.pr ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:var(--mut);font-size:13px}
+.pr li::before{content:"// ";color:var(--acid)}
+.art{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.art .ph{aspect-ratio:3/4;background:repeating-linear-gradient(45deg,#141413 0 10px,#0F0F0E 10px 20px);border:1px solid var(--line);position:relative;display:grid;place-items:center}
+.art .ph svg{width:60%;stroke:var(--ink);fill:none;stroke-width:1.6}
+.art .ph b{position:absolute;left:14px;top:12px;font-size:11px;color:var(--acid);font-weight:400}
+.art h2{font-size:clamp(40px,5vw,76px);margin-bottom:24px}
+.art p{color:var(--mut);margin-bottom:16px}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line)}
+.kv div{padding:18px 0}.kv b{font-family:'Dela Gothic One';font-size:34px;display:block;font-weight:400}
+.kv span{font-size:12px;color:var(--mut);text-transform:uppercase}
+.care{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.care div{background:var(--bg);padding:26px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between}
+.care b{font-family:'Dela Gothic One';font-size:46px;font-weight:400;color:var(--acid)}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.book h2{font-size:clamp(48px,7vw,110px)}
+form{display:grid;gap:12px}
+input,select,textarea{font:inherit;background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--line);padding:16px 0;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--acid)}
+select option{background:#000}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ok{display:none;border:1px solid var(--acid);padding:30px}
+.ok h3{font-size:40px;color:var(--acid);margin-bottom:10px}
+.drop{border:1px dashed var(--line);padding:18px;text-align:center;color:var(--mut);font-size:12px;cursor:pointer}
+.drop:hover{border-color:var(--acid);color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:12px;color:var(--mut)}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:none;place-items:center;padding:20px}
+.modal.on{display:grid}
+.mbox{max-width:520px;width:100%;border:1px solid var(--acid);padding:28px;background:#000;position:relative}
+.mbox svg{width:100%;aspect-ratio:1;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mbox .x{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--ink);font-size:24px;cursor:pointer}
+.mbox .mi{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px}
+.rv{opacity:0;transform:translateY(30px);transition:.8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.bar nav{display:none}.gal{grid-template-columns:repeat(2,1fr)}.prc,.art,.book,.care{grid-template-columns:1fr}.spin{width:44vw;top:12%}section{padding:72px 0}.care div{min-height:auto;gap:14px}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="bar"><a class="logo" href="#">INKHOLE</a><nav><a href="#flash">Флэш</a><a href="#price">Цены</a><a href="#artist">Мастер</a><a href="#care">Уход</a></nav><a href="#book">Запись ↘</a></div>
+
+<header class="hero"><div class="w">
+  <svg class="spin" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs><text font-family="JetBrains Mono" font-size="13" fill="#C6FF00" letter-spacing="4"><textPath href="#c">BLACKWORK · GRAPHIC · FLASH · NOVI SAD · BLACKWORK · GRAPHIC ·</textPath></text><path d="M100 70 L108 96 L134 100 L108 104 L100 130 L92 104 L66 100 L92 96Z" fill="#EDEDE6"/></svg>
+  <h1>Ink<span>hole</span></h1>
+  <div class="row"><p>Тату-студия в Нови-Саде. Графика, блэкворк и флэш-эскизы, которые существуют в одном экземпляре.</p><a class="btn" href="#book">Записаться на сеанс →</a></div>
+</div></header>
+
+<div class="marq"><div><span>Флэш-дни каждую пятницу</span><i>✶</i><span>Стерильно</span><i>✶</i><span>Одноразовые иглы</span><i>✶</i><span>Эскиз под вас</span><i>✶</i><span>Флэш-дни каждую пятницу</span><i>✶</i><span>Стерильно</span><i>✶</i><span>Одноразовые иглы</span><i>✶</i><span>Эскиз под вас</span><i>✶</i></div></div>
+
+<section id="flash"><div class="w">
+  <div class="sh rv"><h2>Флэш<br>лист</h2><p>Готовые эскизы — бьются один раз. Нажмите на эскиз, чтобы забронировать.</p></div>
+  <div class="flt" id="flt"><button class="on" data-c="all">Все</button><button data-c="s">Малые</button><button data-c="m">Средние</button><button data-c="free">Свободные</button></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="price"><div class="w">
+  <div class="sh rv"><h2>Цены</h2><p>Финальная стоимость — после согласования эскиза. Предоплата 20 € бронирует время.</p></div>
+  <div class="prc">
+    <div class="pr rv"><h3>Мини</h3><div class="n">от 60 € <small>до 5 см</small></div><ul><li>Флэш или простая графика</li><li>~1 час работы</li><li>Можно в тот же день</li></ul></div>
+    <div class="pr rv"><h3>Средняя</h3><div class="n">от 140 € <small>до 15 см</small></div><ul><li>Индивидуальный эскиз</li><li>2–3 часа работы</li><li>Одна правка эскиза</li></ul></div>
+    <div class="pr rv"><h3>Сеанс</h3><div class="n">400 € <small>/ день</small></div><ul><li>Крупные работы, рукава</li><li>До 6 часов</li><li>Перерывы и кофе включены</li></ul></div>
+  </div>
+</div></section>
+
+<section id="artist"><div class="w art">
+  <div class="ph rv"><b>[ МАСТЕР ]</b><svg viewBox="0 0 100 120"><circle cx="50" cy="38" r="20"/><path d="M14 118 C18 80 34 68 50 68 S82 80 86 118"/><path d="M38 34h6M56 34h6M44 48c4 3 8 3 12 0"/></svg></div>
+  <div class="rv"><h2>Марко<br>«Ink» Петров</h2>
+    <p>Бью графику и блэкворк с 2014 года. Вдохновляюсь гравюрами, ботаникой и старыми журналами. Не копирую чужие работы — каждый эскиз рисуется с нуля.</p>
+    <p>Работаю один, по записи. Студия на втором этаже в центре, рядом с Дунайским парком.</p>
+    <div class="kv"><div><b>12</b><span>лет опыта</span></div><div><b>3k+</b><span>работ</span></div><div><b>0</b><span>копий</span></div></div>
+  </div>
+</div></section>
+
+<section id="care"><div class="w">
+  <div class="sh rv"><h2>Уход</h2><p>Тату заживает 2–4 недели. Вот что важно в первые дни.</p></div>
+  <div class="care">
+    <div class="rv"><b>01</b><p>Плёнку снять через 3–4 часа, промыть тёплой водой с мылом без отдушек.</p></div>
+    <div class="rv"><b>02</b><p>Тонкий слой заживляющего крема 2–3 раза в день. Не перебарщивать.</p></div>
+    <div class="rv"><b>03</b><p>2 недели — без бассейна, моря, сауны и солярия. Не расчёсывать корочки.</p></div>
+    <div class="rv"><b>04</b><p>Через месяц — бесплатная коррекция, если нужно. Просто напишите.</p></div>
+  </div>
+</div></section>
+
+<section id="book"><div class="w book">
+  <div class="rv"><h2>Запись</h2><p style="color:var(--mut);margin-top:20px;max-width:380px">Опишите идею — отвечу с ценой и датами в течение суток. Телеграм: @inkhole_demo</p></div>
+  <div class="rv">
+    <form id="f" novalidate>
+      <div class="two"><input name="n" placeholder="Имя*" required><input name="c" placeholder="Telegram / телефон*" required></div>
+      <select name="t" id="ftype"><option value="">Что будем бить?</option><option>Флэш-эскиз</option><option>Индивидуальный эскиз</option><option>Перекрытие старой тату</option></select>
+      <div class="two"><input name="p" placeholder="Место на теле"><input name="s" placeholder="Размер, см"></div>
+      <textarea name="m" rows="3" placeholder="Идея, референсы, пожелания"></textarea>
+      <label class="drop" id="drop">+ Прикрепить референс (jpg, png)<input type="file" accept="image/*" hidden id="file"></label>
+      <button class="btn" type="submit">Отправить заявку →</button>
+    </form>
+    <div class="ok" id="ok"><h3>Принято</h3><p>Заявка у мастера. Ответ — в течение 24 часов в мессенджер.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>© 2026 INKHOLE · Нови-Сад</span><span>18+ · только по записи</span><span>Демо-проект студии noise. Компания вымышленная.</span></div></footer>
+
+<div class="modal" id="mod"><div class="mbox"><button class="x" id="mx" aria-label="Закрыть">×</button><svg id="msvg" viewBox="0 0 100 100"></svg><div class="mi"><div><b id="mt" style="font-family:'Dela Gothic One';font-weight:400;font-size:22px;text-transform:uppercase"></b><div id="md" style="color:var(--mut);font-size:12px"></div></div><a class="btn" href="#book" id="mb">Забронировать</a></div></div></div>
+
+<script>
+// флэш-эскизы: простая линейная графика
+const F=[
+ ['Змея','s',70,'M20 80 C20 60 80 70 80 50 S20 40 30 25 Q40 12 52 20 M52 20 l6-3 M52 20 l5 4'],
+ ['Кинжал','m',140,'M50 8 L56 60 L50 70 L44 60Z M34 62 H66 M50 70 V92 M44 92 H56'],
+ ['Мотылёк','m',150,'M50 30 V75 M50 35 C30 10 10 30 22 48 C30 58 44 52 50 45 M50 35 C70 10 90 30 78 48 C70 58 56 52 50 45 M50 55 C36 60 28 74 38 82 C46 86 50 70 50 62 M50 55 C64 60 72 74 62 82 C54 86 50 70 50 62'],
+ ['Глаз','s',60,'M10 50 Q50 15 90 50 Q50 85 10 50Z M50 50 m-12 0 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0 M50 18 V8 M30 24 L24 14 M70 24 L76 14'],
+ ['Роза','m',160,'M50 40 C40 30 58 22 60 34 C62 46 40 48 38 36 C36 22 62 18 68 34 C72 48 52 58 40 50 M50 56 V94 M50 72 C38 64 30 70 28 78 C40 80 46 76 50 72 M50 80 C62 72 70 78 72 86 C60 88 54 84 50 80'],
+ ['Молния','s',55,'M56 8 L30 54 H48 L40 92 L72 40 H52Z'],
+ ['Череп','m',170,'M28 46 C28 22 72 22 72 46 C72 58 66 62 66 70 H34 C34 62 28 58 28 46Z M40 46 a6 6 0 1 0 0.1 0 M60 46 a6 6 0 1 0 0.1 0 M50 54 l-4 8 h8z M40 70 V80 M50 70 V80 M60 70 V80 M36 80 H64'],
+ ['Луна','s',65,'M62 14 A38 38 0 1 0 62 86 A30 30 0 1 1 62 14Z M74 30 l2 6 6 2 -6 2 -2 6 -2-6 -6-2 6-2z'],
+ ['Рука','m',150,'M36 92 V52 C36 46 44 46 44 52 V30 C44 24 52 24 52 30 V50 M52 28 C52 22 60 22 60 28 V50 M60 34 C60 28 68 28 68 34 V60 C68 80 60 92 50 92 M36 60 C30 54 24 58 28 64 L36 76 M48 64 a4 4 0 1 0 .1 0'],
+ ['Звезда','s',50,'M50 8 L60 40 L92 40 L66 60 L76 92 L50 72 L24 92 L34 60 L8 40 L40 40Z'],
+ ['Ласточка','m',130,'M20 40 C40 36 48 46 50 56 C54 40 70 30 92 34 C76 40 66 48 60 60 L74 84 L54 70 L40 86 L46 62 C38 52 30 46 20 40Z M50 56 l3 -2'],
+ ['Сердце','s',60,'M50 86 C20 64 10 46 18 30 C26 16 44 18 50 34 C56 18 74 16 82 30 C90 46 80 64 50 86Z M50 34 V86 M36 50 L64 50']
+];
+const sold=new Set([2,7]);
+const gal=document.getElementById('gal');
+gal.innerHTML=F.map(([n,s,p,d],i)=>`<div class="fl${sold.has(i)?' sold':''}" data-i="${i}" data-s="${s}"><span class="st">${sold.has(i)?'Набито':'Свободен'}</span><svg viewBox="0 0 100 100"><path d="${d}"/></svg><div class="cap"><span>${n}</span><span>${p} €</span></div></div>`).join('');
+document.getElementById('flt').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ document.querySelectorAll('#flt button').forEach(x=>x.classList.toggle('on',x===b));const c=b.dataset.c;
+ gal.querySelectorAll('.fl').forEach(f=>f.classList.toggle('hide',!(c==='all'||(c==='free'?!f.classList.contains('sold'):f.dataset.s===c))))};
+const mod=document.getElementById('mod');
+gal.onclick=e=>{const f=e.target.closest('.fl');if(!f)return;const i=+f.dataset.i,[n,s,p,d]=F[i];
+ document.getElementById('msvg').innerHTML=`<path d="${d}"/>`;document.getElementById('mt').textContent=n;
+ document.getElementById('md').textContent=(s==='s'?'до 5 см':'до 15 см')+' · '+p+' €'+(sold.has(i)?' · уже набит':'');
+ const mb=document.getElementById('mb');mb.style.display=sold.has(i)?'none':'';mb.onclick=()=>{mod.classList.remove('on');const t=document.getElementById('ftype');t.value='Флэш-эскиз';document.querySelector('[name=m]').value='Флэш: '+n};
+ mod.classList.add('on')};
+document.getElementById('mx').onclick=()=>mod.classList.remove('on');mod.onclick=e=>{if(e.target===mod)mod.classList.remove('on')};
+addEventListener('keydown',e=>{if(e.key==='Escape')mod.classList.remove('on')});
+document.getElementById('file').onchange=e=>{const f=e.target.files[0];if(f)document.getElementById('drop').firstChild.textContent='✓ '+f.name+' '};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();let ok=true;e.target.querySelectorAll('[required]').forEach(i=>{const b=!i.value.trim();i.style.borderColor=b?'#ff4d4d':'';if(b)ok=false});
+ if(ok){e.target.style.display='none';document.getElementById('ok').style.display='block'}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
