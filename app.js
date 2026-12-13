@@ -6,26 +6,27 @@ const mob=()=>innerWidth<=1000;
 
 /* ---------- флэш-эскизы ---------- */
 const F=[
- ['Змея','s',70,'M20 80 C20 60 80 70 80 50 S20 40 30 25 Q40 12 52 20 M52 20 l6-3 M52 20 l5 4'],
- ['Кинжал','m',140,'M50 8 L56 60 L50 70 L44 60Z M34 62 H66 M50 70 V92 M44 92 H56'],
- ['Мотылёк','m',150,'M50 30 V75 M50 35 C30 10 10 30 22 48 C30 58 44 52 50 45 M50 35 C70 10 90 30 78 48 C70 58 56 52 50 45 M50 55 C36 60 28 74 38 82 C46 86 50 70 50 62 M50 55 C64 60 72 74 62 82 C54 86 50 70 50 62'],
- ['Глаз','s',60,'M10 50 Q50 15 90 50 Q50 85 10 50Z M50 50 m-12 0 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0 M50 18 V8 M30 24 L24 14 M70 24 L76 14'],
- ['Роза','m',160,'M50 40 C40 30 58 22 60 34 C62 46 40 48 38 36 C36 22 62 18 68 34 C72 48 52 58 40 50 M50 56 V94 M50 72 C38 64 30 70 28 78 C40 80 46 76 50 72 M50 80 C62 72 70 78 72 86 C60 88 54 84 50 80'],
- ['Молния','s',55,'M56 8 L30 54 H48 L40 92 L72 40 H52Z'],
- ['Череп','m',170,'M28 46 C28 22 72 22 72 46 C72 58 66 62 66 70 H34 C34 62 28 58 28 46Z M40 46 a6 6 0 1 0 0.1 0 M60 46 a6 6 0 1 0 0.1 0 M50 54 l-4 8 h8z M40 70 V80 M50 70 V80 M60 70 V80 M36 80 H64'],
- ['Луна','s',65,'M62 14 A38 38 0 1 0 62 86 A30 30 0 1 1 62 14Z M74 30 l2 6 6 2 -6 2 -2 6 -2-6 -6-2 6-2z'],
- ['Рука','m',150,'M36 92 V52 C36 46 44 46 44 52 V30 C44 24 52 24 52 30 V50 M52 28 C52 22 60 22 60 28 V50 M60 34 C60 28 68 28 68 34 V60 C68 80 60 92 50 92 M36 60 C30 54 24 58 28 64 L36 76 M48 64 a4 4 0 1 0 .1 0'],
- ['Звезда','s',50,'M50 8 L60 40 L92 40 L66 60 L76 92 L50 72 L24 92 L34 60 L8 40 L40 40Z'],
- ['Ласточка','m',130,'M20 40 C40 36 48 46 50 56 C54 40 70 30 92 34 C76 40 66 48 60 60 L74 84 L54 70 L40 86 L46 62 C38 52 30 46 20 40Z M50 56 l3 -2'],
- ['Сердце','s',60,'M50 86 C20 64 10 46 18 30 C26 16 44 18 50 34 C56 18 74 16 82 30 C90 46 80 64 50 86Z M50 34 V86 M36 50 L64 50']
+ ['Ласточка','s',6500,'img/flash/f01.webp'],
+ ['Роза с лентой','m',14000,'img/flash/f02.webp'],
+ ['Трайбл','m',12000,'img/flash/f03.webp'],
+ ['Весёлый Роджер','m',13000,'img/flash/f04.webp'],
+ ['Осьминог','m',18000,'img/flash/f05.webp'],
+ ['Неотрайбл','s',7000,'img/flash/f06.webp'],
+ ['Калавера','m',16000,'img/flash/f07.webp'],
+ ['Ладонь','m',15000,'img/flash/f08.webp'],
+ ['Роза','s',8000,'img/flash/f09.webp'],
+ ['Трайбл-пламя','s',7500,'img/flash/f10.webp'],
+ ['Корона','m',12000,'img/flash/f11.webp'],
+ ['Ласточка','s',5500,'img/flash/f12.webp']
 ];
 const sold=new Set([2,7]);
+const rub=n=>n.toLocaleString('ru-RU').replace(/\s/g,'\u00a0')+'\u00a0₽';
 const desk=$('#desk');
 F.forEach(([n,sz,p,d],i)=>{const c=document.createElement('button');c.type='button';
   c.className='card'+(sold.has(i)?' sold':'');c.dataset.i=i;c.dataset.c=sz;
   if(!sold.has(i))c.dataset.cur='Взять';
-  c.setAttribute('aria-label',`${n}, ${p} €${sold.has(i)?', уже набит':''}`);
-  c.innerHTML=`<span class="st">${sold.has(i)?'Набито':'№ '+String(i+1).padStart(2,'0')}</span><svg viewBox="0 0 100 100"><path d="${d}"/></svg><span class="cap"><span>${n}</span><span>${p} €</span></span>`;
+  c.setAttribute('aria-label',`${n}, ${rub(p)}${sold.has(i)?', уже набит':''}`);
+  c.innerHTML=`<span class="st">${sold.has(i)?'Набито':'№ '+String(i+1).padStart(2,'0')}</span><span class="fi"><img src="${d}" alt="" loading="lazy"></span><span class="cap"><span>${n}</span><span>${rub(p)}</span></span>`;
   desk.append(c)});
 const cards=$$('.card');
 
@@ -38,12 +39,12 @@ $('#flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
 /* модалка */
 const mod=$('#mod');let cur=null,last=null;
 const openM=i=>{cur=F[i];last=document.activeElement;
-  $('#msvg').innerHTML=`<path d="${cur[3]}"/>`;$('#mt').textContent=cur[0];
-  $('#md').textContent=`${cur[1]==='s'?'малый · до 6 см':'средний · до 12 см'} · ${cur[2]} €`;
+  $('#msvg').innerHTML=`<img src="${cur[3]}" alt="${cur[0]}">`;$('#mt').textContent=cur[0];
+  $('#md').textContent=`${cur[1]==='s'?'малый · до 6 см':'средний · до 12 см'} · ${rub(cur[2])}`;
   mod.hidden=false;Kit.stop&&Kit.stop();$('#mx').focus();
-  if(!reduce){const p=$('#msvg path'),L=p.getTotalLength();
+  if(!reduce){const p=$('#msvg img');
     gsap.fromTo('.mbox',{y:60,rotate:-4,opacity:0},{y:0,rotate:0,opacity:1,duration:.8,ease:'expo.out'});
-    gsap.fromTo(p,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:1.4,ease:'power2.inOut',delay:.15})}};
+    gsap.fromTo(p,{scale:.85,rotate:-6,opacity:0,filter:'blur(6px)'},{scale:1,rotate:0,opacity:1,filter:'blur(0px)',duration:1.1,ease:'expo.out',delay:.15})}};
 const closeM=()=>{if(mod.hidden)return;mod.hidden=true;Kit.start&&Kit.start();last&&last.focus()};
 desk.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;const i=+c.dataset.i;
   if(sold.has(i)){if(!reduce)gsap.fromTo(c,{x:-8},{x:0,duration:.5,ease:'elastic.out(1,.3)'});return}openM(i)});
