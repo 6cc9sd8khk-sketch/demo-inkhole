@@ -1,162 +1,210 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INKHOLE — тату-студия в Москве</title>
-<meta name="description" content="INKHOLE — трайбл, неотрайбл, евротрэш, блэкворк и олд-скул в Москве. Каждый эскиз в одном экземпляре. Запись онлайн.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%230A0A0A%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%227%22 fill=%22%23C6FF00%22/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="js/kit.css?v=3">
-<link rel="stylesheet" href="style.css">
+<title>INK HOLE — тату-студия в Москве</title>
+<meta name="description" content="Тату-студия у Чистых прудов: трайбл, неотрайбл, евротрэш, блэкворк, олд-скул. Эскизы с нуля, флэш бьётся один раз, переводку переклеиваем, пока не скажете «да».">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2213%22 fill=%22none%22 stroke=%22%234b39a8%22 stroke-width=%223%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%227%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oi&family=Neucha&family=Wix+Madefor+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
+<a class="skip" href="#flash">К флэш-листу</a>
 
-<div class="pl" id="pl" aria-hidden="true">
-  <svg class="pl-s" viewBox="0 0 100 100"><path id="plp" d="M50 30 V75 M50 35 C30 10 10 30 22 48 C30 58 44 52 50 45 M50 35 C70 10 90 30 78 48 C70 58 56 52 50 45 M50 55 C36 60 28 74 38 82 C46 86 50 70 50 62 M50 55 C64 60 72 74 62 82 C54 86 50 70 50 62"/></svg>
-  <p class="pl-t">ЗАПРАВЛЯЕМ МАШИНКУ <b id="pln">000</b>%</p>
-</div>
-<div class="k-bar"></div><div class="k-grain"></div>
-
-<header class="hd">
-  <a class="logo" href="#top">INK<span>HOLE</span></a>
-  <nav><a href="#flash">Флэш</a><a href="#works">Работы</a><a href="#price">Цены</a><a href="#care">Уход</a></nav>
-  <a class="hd-b" href="#book" data-mag>Запись ↘</a>
+<header class="hd" id="hd">
+  <a class="logo" href="#top" aria-label="INK HOLE — в начало">INK HOLE</a>
+  <nav class="nav" aria-label="Разделы"><a href="#flash">Флэш</a><a href="#works">Работы</a><a href="#price">Цены</a><a href="#care">Уход</a></nav>
+  <a class="btn btn-s" href="#book">Записаться</a>
 </header>
 
-<main id="top">
-<!-- ГЕРОЙ -->
-<section class="hero" id="hero">
-  <div class="hero-bg"><img src="img/p11.webp" alt=""></div>
-  <div class="hero-lens" id="lens"><img src="img/p11.webp" alt="Татуировка в работе"></div>
-  <h1 class="hero-h" id="hh"><span class="l1">INK</span><span class="l2">HOLE</span></h1>
-  <svg class="spin" id="spin" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs><text font-family="JetBrains Mono" font-size="13" fill="#C6FF00" letter-spacing="4"><textPath href="#c">BLACKWORK · GRAPHIC · FLASH · MOSCOW · BLACKWORK · GRAPHIC ·</textPath></text><path d="M100 70 L108 96 L134 100 L108 104 L100 130 L92 104 L66 100 L92 96Z" fill="#C6FF00"/></svg>
-  <div class="hero-row">
-    <p class="hero-p">Тату-студия в Москве. Трайбл, неотрайбл, евротрэш, блэкворк и&nbsp;олд-скул — эскизы в&nbsp;одном экземпляре.</p>
-    <p class="hero-hint">← водите курсором: под чернилами — кожа</p>
-    <a class="btn" href="#book" data-mag><span>Записаться на сеанс</span><i>→</i></a>
-  </div>
-</section>
-
-<!-- ЛЕНТЫ -->
-<div class="tapes" aria-hidden="true">
-  <div class="tape t1" data-marquee data-speed="26"><div class="mq-t"><span>Флэш-дни каждую пятницу ✶ Стерильно ✶ Одноразовые иглы ✶ Эскиз под вас ✶&nbsp;</span><span>Флэш-дни каждую пятницу ✶ Стерильно ✶ Одноразовые иглы ✶ Эскиз под вас ✶&nbsp;</span></div></div>
-  <div class="tape t2" data-marquee="rev" data-speed="30"><div class="mq-t"><span>18+ ✶ Только по записи ✶ Без копий чужих работ ✶ Москва ✶&nbsp;</span><span>18+ ✶ Только по записи ✶ Без копий чужих работ ✶ Москва ✶&nbsp;</span></div></div>
-</div>
-
-<!-- ФЛЭШ — стол -->
-<section class="flash" id="flash">
-  <div class="fl-pin">
-    <div class="fl-head">
-      <h2 class="h2" data-split>Флэш-лист</h2>
-      <div class="fl-side"><p>Готовые эскизы — бьются один раз. Нажмите на эскиз, чтобы забронировать.</p>
-        <div class="flt" id="flt"><button class="on" data-c="all">Все</button><button data-c="s">Малые</button><button data-c="m">Средние</button><button data-c="free">Свободные</button></div></div>
+<main>
+<!-- ============ СЕАНС ============ -->
+<section class="ss" id="top" aria-label="Как проходит сеанс">
+  <div class="ss-pin">
+    <div class="paper">
+      <h1><span class="st">Переводку можно смыть.</span> <span class="in">Тату — нет.</span></h1>
+      <p class="lead">Тату-студия у Чистых прудов. Эскизы рисую с нуля, а переводку клеим столько раз, сколько нужно, — пока вы не скажете зеркалу «да».</p>
+      <div class="cta"><a class="btn" href="#book">Записаться на сеанс</a><a class="btn btn-l" href="#flash">Флэш-лист</a></div>
+      <div class="stage" id="stage">
+        <div class="stage-top"><span class="sn" id="sn">1 из 4</span><span class="tm">на часах <b id="tm">0:00</b></span></div>
+        <h2 id="sh">Переводка</h2>
+        <p id="stx">Клеим эскиз на кожу и смотрим в зеркало. Криво, высоко, мелко — смываем и клеим заново. Пока линии фиолетовые, можно всё.</p>
+        <div class="re" id="re"><button type="button" class="btn btn-l btn-s" id="again">Смыть и переклеить</button><span class="cnt" id="cnt" aria-live="polite"></span></div>
+        <p class="sr" aria-live="polite" id="live"></p>
+      </div>
     </div>
-    <div class="desk" id="desk"></div>
+    <div class="skin" id="skin">
+      <svg class="pores" aria-hidden="true"><filter id="pr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .32  0 0 0 0 .16  0 0 0 0 .12  0 0 0 -2.2 1.25"/></filter><filter id="bl" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006" numOctaves="3" seed="2"/><feColorMatrix values="0 0 0 0 .78  0 0 0 0 .35  0 0 0 0 .3  0 0 0 1.4 -.55"/></filter><rect width="100%" height="100%" filter="url(#bl)" opacity=".5"/><rect width="100%" height="100%" filter="url(#pr)" opacity=".55"/></svg>
+      <svg class="tat" id="tat" viewBox="-60 -80 1020 980" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ласточка: переводка на коже, которую мастер забивает чёрным по мере прокрутки">
+        <defs>
+          <filter id="smear" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.1"/></filter>
+          <mask id="fillM" maskUnits="userSpaceOnUse" x="-60" y="-80" width="1020" height="980"><g id="fillC" fill="#fff"></g></mask>
+          <path id="sw" d=""/>
+          <linearGradient id="filmG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset=".55" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+        </defs>
+        <circle class="mole" id="mole" cx="30" cy="70" r="7"/>
+        <g id="dz">
+          <rect class="grab" x="-20" y="-20" width="940" height="860" fill="transparent"/>
+          <g id="stG" class="stG"><use href="#sw" class="st-ghost" transform="translate(2.5 1.5)"/><use href="#sw" class="st-line" id="stLine"/></g>
+          <g id="inkG" class="inkG"><use href="#sw" class="sw-fill" mask="url(#fillM)"/><g id="lineG"></g></g>
+          <g id="film" class="film"><rect x="-10" y="-30" width="930" height="870" rx="90" fill="url(#filmG)"/><path d="M90 140c80 30 140-10 230 20M600 760c90-10 150 30 220 0M30 520c40 60 20 120 60 170"/></g>
+          <g id="needle" class="needle"><g class="nd-b"><circle r="9"/><circle r="2.5" class="tip"/></g></g>
+        </g>
+        <g id="moleNote" class="mole-note"><path d="M46 62c50-34 110-46 170-40"/><text x="232" y="36">родинку обойдём</text></g>
+      </svg>
+      <div class="sheet" id="sheet" aria-hidden="true"><div class="sheet-ghost"></div></div>
+      <p class="hint" id="hint">Тяните переводку мышкой — пока она фиолетовая, её можно двигать</p>
+    </div>
   </div>
 </section>
 
-<!-- РАБОТЫ — стопка -->
-<section class="works" id="works">
-  <div class="wk-head"><h2 class="h2" data-split>Свежее<br>из студии</h2><p data-up>Каждая работа — один человек, одна история. Листайте: карточки ложатся друг на друга.</p></div>
-  <div class="stack">
-    <article class="wk"><figure><img src="img/p13.webp" alt="Олд-скул рукав, цвет" loading="lazy"></figure><div class="wk-i"><b>01</b><h3>Олд-скул</h3><p>3 сеанса · 14 часов</p></div></article>
-    <article class="wk"><figure><img src="img/p14.webp" alt="Полинезийский трайбл на спине" loading="lazy"></figure><div class="wk-i"><b>02</b><h3>Трайбл</h3><p>4 сеанса · 20 часов</p></div></article>
-    <article class="wk"><figure><img src="img/p15.webp" alt="Неотрайбл на плече" loading="lazy"></figure><div class="wk-i"><b>03</b><h3>Неотрайбл</h3><p>1 сеанс · 4 часа</p></div></article>
-    <article class="wk"><figure><img src="img/p16.webp" alt="Дарк-графика на шее и груди" loading="lazy"></figure><div class="wk-i"><b>04</b><h3>Евротрэш</h3><p>2 сеанса · 9 часов</p></div></article>
-    <article class="wk"><figure><img src="img/p17.webp" alt="Блэкворк-рукава" loading="lazy"></figure><div class="wk-i"><b>05</b><h3>Блэкворк</h3><p>5 сеансов · 26 часов</p></div></article>
-    <article class="wk"><figure><img src="img/p3.webp" alt="Цветная геометрия на предплечье" loading="lazy"></figure><div class="wk-i"><b>06</b><h3>Нью-скул</h3><p>2 сеанса · 7 часов</p></div></article>
+<!-- ============ ФЛЭШ ============ -->
+<section class="sec flash" id="flash">
+  <div class="sec-h">
+    <h2 class="ih">Флэш-лист</h2>
+    <p>Готовые эскизы бьются один раз. Фиолетовые свободны. Чёрные уже на ком-то: их не повторяем, но похожий нарисую с нуля.</p>
+  </div>
+  <div class="fl-bar">
+    <div class="seg" role="radiogroup" aria-label="Фильтр эскизов"><button type="button" role="radio" aria-checked="true" data-f="all">Все</button><button type="button" role="radio" aria-checked="false" data-f="s">До 8 см</button><button type="button" role="radio" aria-checked="false" data-f="m">До 15 см</button><button type="button" role="radio" aria-checked="false" data-f="free">Свободные</button></div>
+    <p class="fl-note">По пятницам флэш-день: эскизы с листа на 20 % дешевле.</p>
+  </div>
+  <div class="fl-grid" id="fl"></div>
+</section>
+
+<!-- ============ РАБОТЫ ============ -->
+<section class="sec works" id="works">
+  <div class="sec-h">
+    <h2 class="ih">Уже навсегда</h2>
+    <p>Каждая из этих работ когда-то была фиолетовой переводкой, которую переклеивали по два-три раза.</p>
+  </div>
+  <div class="wk-grid">
+    <figure class="wk wk-a"><img src="img/p13.webp" alt="Цветной олд-скул рукав с лентой и надписью" loading="lazy" decoding="async"><figcaption><b>Олд-скул</b><span>3 сеанса, 14 часов</span></figcaption></figure>
+    <figure class="wk wk-b"><img src="img/p14.webp" alt="Полинезийский трайбл на всю спину" loading="lazy" decoding="async"><figcaption><b>Трайбл</b><span>4 сеанса, 20 часов</span></figcaption></figure>
+    <figure class="wk"><img src="img/p15.webp" alt="Неотрайбл на плече" loading="lazy" decoding="async"><figcaption><b>Неотрайбл</b><span>1 сеанс, 4 часа</span></figcaption></figure>
+    <figure class="wk"><img src="img/p16.webp" alt="Тёмная графика на шее и груди" loading="lazy" decoding="async"><figcaption><b>Евротрэш</b><span>2 сеанса, 9 часов</span></figcaption></figure>
+    <figure class="wk"><img src="img/p17.webp" alt="Блэкворк на обеих руках" loading="lazy" decoding="async"><figcaption><b>Блэкворк</b><span>5 сеансов, 26 часов</span></figcaption></figure>
+    <figure class="wk"><img src="img/p3.webp" alt="Цветная геометрия на предплечье" loading="lazy" decoding="async"><figcaption><b>Нью-скул</b><span>2 сеанса, 7 часов</span></figcaption></figure>
   </div>
 </section>
 
-<!-- МАСТЕР -->
-<section class="artist" id="artist">
-  <div class="ar-ph">
-    <figure class="ar-a" data-img><img src="img/p10.webp" alt="Олд-скул на кисти, работа в процессе" loading="lazy"></figure>
-    <figure class="ar-b" data-img="left"><img src="img/p9.webp" alt="Рабочее место" loading="lazy"></figure>
-    <span class="ar-tag">[ МАСТЕР ]</span>
-  </div>
-  <div class="ar-t">
-    <h2 class="h2" data-split>Макс<br>«Ink» Петров</h2>
-    <p data-up>Бью трайбл, блэкворк и олд-скул с 2014 года. Вдохновляюсь полинезийским орнаментом, гравюрами и старыми флэш-листами. Не копирую чужие работы — каждый эскиз рисуется с нуля.</p>
-    <p data-up>Работаю один, по записи. Студия на втором этаже в центре, рядом с Чистыми прудами.</p>
-    <div class="kv" data-stagger><div><b data-count="12">12</b><span>лет опыта</span></div><div><b><span data-count="3">3</span>k+</b><span>работ</span></div><div><b>0</b><span>копий</span></div></div>
-  </div>
-</section>
-
-<!-- ЦЕНЫ -->
-<section class="price" id="price">
-  <h2 class="h2" data-split>Цены</h2>
-  <p class="price-d" data-up>Финальная стоимость — после согласования эскиза. Предоплата 2&nbsp;000&nbsp;₽ бронирует время.</p>
-  <div class="tix" id="tix">
-    <article class="tk"><div class="tk-t"><span>№ 001</span><span>МИНИ</span></div><b>от 6&nbsp;000&nbsp;₽</b><small>до 5 см</small><ul><li>Флэш или простая графика</li><li>~1 час работы</li><li>Можно в тот же день</li></ul><div class="tk-cut"></div><a href="#book" data-t="Флэш-эскиз">Забронировать →</a></article>
-    <article class="tk tk-h"><div class="tk-t"><span>№ 002</span><span>СРЕДНЯЯ</span></div><b>от 14&nbsp;000&nbsp;₽</b><small>до 15 см</small><ul><li>Индивидуальный эскиз</li><li>2–3 часа работы</li><li>Одна правка эскиза</li></ul><div class="tk-cut"></div><a href="#book" data-t="Индивидуальный эскиз">Забронировать →</a></article>
-    <article class="tk"><div class="tk-t"><span>№ 003</span><span>СЕАНС</span></div><b>40&nbsp;000&nbsp;₽</b><small>за день</small><ul><li>Крупные работы, рукава</li><li>До 6 часов</li><li>Перерывы и кофе включены</li></ul><div class="tk-cut"></div><a href="#book" data-t="Индивидуальный эскиз">Забронировать →</a></article>
+<!-- ============ МАСТЕР ============ -->
+<section class="sec master" id="master">
+  <figure class="ms-ph"><img src="img/p11.webp" alt="Макс бьёт татуировку на предплечье, в синих перчатках" loading="lazy" decoding="async"></figure>
+  <div class="ms-t">
+    <h2 class="ih">Макс</h2>
+    <p class="ms-l">Бью трайбл, блэкворк и олд-скул с 2014 года — больше трёх тысяч работ и ни одной копии чужого эскиза. Вдохновляюсь полинезийским орнаментом, гравюрами и старыми флэш-листами.</p>
+    <p>Работаю один и только по записи. Студия на втором этаже, пять минут от метро «Чистые пруды».</p>
+    <p class="hand">Если сомневаетесь — не бьём. Переводка подождёт.</p>
+    <h3>Что вы увидите на сеансе</h3>
+    <ul class="ms-list">
+      <li>Иглы и картриджи вскрываю при вас. Всё, что касается кожи, — одноразовое.</li>
+      <li>Переводку переклеиваем бесплатно, сколько угодно раз.</li>
+      <li>Перерывы — когда скажете. Кофе и вода — без вопросов.</li>
+      <li>Только с 18 лет, паспорт с собой.</li>
+    </ul>
   </div>
 </section>
 
-<!-- УХОД -->
-<section class="care" id="care">
-  <div class="care-h"><h2 class="h2" data-split>Уход</h2><p data-up>Тату заживает 2–4 недели. Вот что важно в первые дни.</p></div>
+<!-- ============ ЦЕНЫ ============ -->
+<section class="sec price" id="price">
+  <div class="sec-h">
+    <h2 class="ih">Цены</h2>
+    <p>Точную цену скажу после эскиза. Предоплата 2&nbsp;000&nbsp;₽ бронирует время и потом уходит в счёт тату. Перенос бесплатный, если предупредили за 48 часов.</p>
+  </div>
+  <div class="pr-grid">
+    <article class="pr">
+      <h3>Мини</h3>
+      <p class="pr-p">от 6&nbsp;000&nbsp;₽</p>
+      <div class="pr-size"><div class="real" aria-hidden="true"><i></i></div><p>До 5 см — со спичечный коробок. Слева — в натуральную величину, если экран не врёт.</p></div>
+      <ul><li>Флэш или простая графика</li><li>Около часа</li><li>Часто — в тот же день</li></ul>
+      <a class="btn btn-l" href="#book" data-size="5">Записаться</a>
+    </article>
+    <article class="pr">
+      <h3>Средняя</h3>
+      <p class="pr-p">от 14&nbsp;000&nbsp;₽</p>
+      <div class="pr-size"><div class="phone" aria-hidden="true"><i></i></div><p>До 15 см — примерно с телефон. Эскиз рисую под вас, одна правка входит в цену.</p></div>
+      <ul><li>Индивидуальный эскиз</li><li>2–3 часа</li><li>Одна правка эскиза</li></ul>
+      <a class="btn btn-l" href="#book" data-size="12">Записаться</a>
+    </article>
+    <article class="pr pr-d">
+      <h3>Сеанс</h3>
+      <p class="pr-p">40&nbsp;000&nbsp;₽ за день</p>
+      <div class="pr-size"><div class="day" aria-hidden="true"><i></i></div><p>До шести часов работы. Рукав, спина, бедро — по сеансу в месяц, пока не закончим.</p></div>
+      <ul><li>Крупные работы и рукава</li><li>До 6 часов</li><li>Обед и перерывы включены</li></ul>
+      <a class="btn" href="#book" data-size="30">Записаться</a>
+    </article>
+  </div>
+</section>
+
+<!-- ============ УХОД ============ -->
+<section class="sec care" id="care">
+  <div class="sec-h">
+    <h2 class="ih">Уход</h2>
+    <p>Тату заживает две-четыре недели. Вот как будет выглядеть ваша ласточка и что с ней делать.</p>
+  </div>
   <ol class="cr">
-    <li><b>01</b><div><h3>3–4 часа</h3><p>Снять плёнку, промыть тёплой водой с мылом без отдушек.</p></div></li>
-    <li><b>02</b><div><h3>2–3 раза в день</h3><p>Тонкий слой заживляющего крема. Не перебарщивать.</p></div></li>
-    <li><b>03</b><div><h3>2 недели</h3><p>Без бассейна, моря, сауны и солярия. Не расчёсывать корочки.</p></div></li>
-    <li><b>04</b><div><h3>Через месяц</h3><p>Бесплатная коррекция, если нужно. Просто напишите.</p></div></li>
+    <li class="cr-0"><div class="cr-skin"><i></i></div><h3>Сразу после</h3><p>Под плёнкой, кожа красная — так и должно быть. Через 3–4 часа снять плёнку и промыть тёплой водой с мылом без отдушек.</p></li>
+    <li class="cr-1"><div class="cr-skin"><i></i></div><h3>1–3 день</h3><p>Тонкий слой заживляющего крема 2–3 раза в день. Не перебарщивать: коже нужно дышать.</p></li>
+    <li class="cr-2"><div class="cr-skin"><i></i></div><h3>Вторая неделя</h3><p>Чешется и шелушится. Не расчёсывать и не отдирать корочки. Без бассейна, моря, сауны и солярия.</p></li>
+    <li class="cr-3"><div class="cr-skin"><i></i></div><h3>Через месяц</h3><p>Зажила. Если где-то посветлело — коррекция бесплатно, просто напишите.</p></li>
   </ol>
 </section>
 
-<!-- ЗАПИСЬ -->
-<section class="book" id="book">
-  <h2 class="book-h" data-split>Запись</h2>
+<!-- ============ ЗАПИСЬ ============ -->
+<section class="sec book" id="book">
+  <div class="sec-h">
+    <h2 class="ih">Запись</h2>
+    <p>Отвечу в течение суток в Telegram или по телефону: предложу время и спрошу про эскиз.</p>
+  </div>
   <div class="bk">
-    <div class="body-w">
-      <p class="bw-k">1. Где будем бить? <span id="zl">нажмите на силуэт</span></p>
-      <svg class="body" id="body" viewBox="0 0 200 420" role="group" aria-label="Выбор места на теле">
-        <g class="zn" data-z="Шея"><rect x="88" y="52" width="24" height="18" rx="6"/></g>
-        <circle class="head" cx="100" cy="30" r="22"/>
-        <g class="zn" data-z="Плечо"><path d="M60 74 Q70 66 86 70 L86 96 L58 104Z"/><path d="M140 74 Q130 66 114 70 L114 96 L142 104Z"/></g>
-        <g class="zn" data-z="Грудь"><path d="M86 70 H114 L118 130 H82Z"/></g>
-        <g class="zn" data-z="Живот"><path d="M82 132 H118 L116 196 H84Z"/></g>
-        <g class="zn" data-z="Предплечье"><path d="M56 108 L68 104 L62 196 L48 194Z"/><path d="M144 108 L132 104 L138 196 L152 194Z"/></g>
-        <g class="zn" data-z="Кисть"><path d="M47 198 L62 200 L60 226 L44 222Z"/><path d="M153 198 L138 200 L140 226 L156 222Z"/></g>
-        <g class="zn" data-z="Бедро"><path d="M84 198 H99 L96 300 H78Z"/><path d="M116 198 H101 L104 300 H122Z"/></g>
-        <g class="zn" data-z="Голень"><path d="M78 304 H96 L94 400 H80Z"/><path d="M122 304 H104 L106 400 H120Z"/></g>
+    <div class="bk-body">
+      <p class="hand bk-q">Где будем бить? Нажмите на место</p>
+      <svg class="body" id="body" viewBox="0 0 200 430" role="group" aria-label="Место на теле">
+        <path class="bd-o" id="bdO" d=""/>
+        <ellipse class="bd-o" cx="100" cy="30" rx="16" ry="20"/>
+        <g id="zones"></g>
+        <g id="bdMark"></g>
       </svg>
+      <p class="bk-z" id="bkZ" aria-live="polite">Место не выбрано</p>
     </div>
-    <div class="bk-f">
-      <form id="f" novalidate>
-        <div class="two"><label class="fl"><input name="n" required placeholder=" "><span>Имя*</span></label><label class="fl"><input name="c" required placeholder=" "><span>Telegram / телефон*</span></label></div>
-        <p class="bw-k">2. Что будем бить?</p>
-        <div class="chips" id="ft"><button type="button" class="on">Флэш-эскиз</button><button type="button">Индивидуальный эскиз</button><button type="button">Перекрытие старой тату</button></div>
-        <p class="bw-k">3. Размер: <b id="szv">8 см</b></p>
-        <input type="range" id="sz" min="2" max="30" value="8" aria-label="Размер в сантиметрах">
-        <label class="fl"><input name="p" id="place" placeholder=" "><span>Место на теле</span></label>
-        <label class="fl"><textarea name="m" id="msg" rows="2" placeholder=" "></textarea><span>Идея, референсы, пожелания</span></label>
-        <label class="drop" id="drop"><span>+ Прикрепить референс</span><input type="file" accept="image/*" hidden id="file"></label>
-        <button class="btn" type="submit" data-mag><span>Отправить заявку</span><i>→</i></button>
-      </form>
-      <div class="ok" id="ok" hidden><h3>Принято</h3><p>Заявка у мастера. Ответ — в течение 24 часов в мессенджер.</p></div>
-    </div>
+    <form class="fm" id="fm" novalidate>
+      <div class="row2">
+        <div class="fld"><label for="fN">Имя</label><input id="fN" name="n" autocomplete="given-name" required></div>
+        <div class="fld"><label for="fC">Telegram или телефон</label><input id="fC" name="c" required placeholder="@nickname или +7…"></div>
+      </div>
+      <fieldset class="fld"><legend>Что будем бить</legend>
+        <div class="rad" id="fT"><label><input type="radio" name="t" value="flash"><span>Эскиз с флэш-листа</span></label><label><input type="radio" name="t" value="own" checked><span>Индивидуальный эскиз</span></label><label><input type="radio" name="t" value="cover"><span>Перекрытие старой тату</span></label></div>
+      </fieldset>
+      <div class="fld" id="fFw" hidden><label for="fF">Эскиз</label><select id="fF" name="f"></select></div>
+      <div class="row2">
+        <div class="fld"><label for="fZ">Место на теле</label><select id="fZ" name="z"><option value="">Выберите на силуэте или здесь</option></select></div>
+        <div class="fld"><label for="fS">Размер: <b id="fSv">8 см</b></label><input type="range" id="fS" name="s" min="3" max="40" value="8"></div>
+      </div>
+      <div class="fld"><label for="fI">Идея, референсы, пожелания</label><textarea id="fI" name="i" rows="3" placeholder="Например: ласточка на запястье, тонкий контур, без цвета"></textarea></div>
+      <div class="fld file"><label class="btn btn-l btn-s" for="fR">Прикрепить референс</label><input type="file" id="fR" accept="image/*"><span id="fRn"></span></div>
+      <p class="fe" id="fe" role="alert"></p>
+      <button class="btn" type="submit">Отправить заявку</button>
+    </form>
+    <div class="ok" id="ok" hidden tabindex="-1"><h3 id="okH"></h3><p id="okT"></p><button type="button" class="btn btn-l" id="okR">Новая заявка</button></div>
   </div>
 </section>
 </main>
 
 <footer class="ft">
-  <a class="ft-big" href="#top" aria-label="Наверх">INKHOLE</a>
-  <div class="ft-r"><span>© 2026 INKHOLE · Москва</span><span>18+ · только по записи · @inkhole_demo</span><span>Демо-проект студии noise. Компания вымышленная.</span></div>
+  <p class="ft-big" aria-hidden="true"><span class="ft-st">INK HOLE</span><span class="ft-in">INK HOLE</span></p>
+  <div class="ft-row">
+    <p>Москва, Чистопрудный бульвар, второй этаж.<br>12:00–21:00, только по записи. 18+</p>
+    <p>Telegram <a href="#book">@inkhole_demo</a><br>Телефон +7 900 000-00-00</p>
+    <p>© 2026 INK HOLE. Демо-проект студии noise. Компания вымышленная.<br>Фото — StockSnap, эскизы — rawpixel, CC0. <a href="img/CREDITS.txt">Список</a></p>
+  </div>
 </footer>
 
-<div class="modal" id="mod" role="dialog" aria-modal="true" aria-labelledby="mt" hidden>
-  <div class="mbox"><button class="x" id="mx" aria-label="Закрыть">×</button>
-    <div id="msvg"></div>
-    <div class="mi"><div><b id="mt"></b><span id="md"></span></div><a class="btn" href="#book" id="mb"><span>Забронировать</span><i>→</i></a></div>
-  </div>
-</div>
+<dialog class="md" id="md" aria-labelledby="mdH"><div class="md-in" id="mdIn"></div></dialog>
 
-<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/SplitText.min.js"></script><script src="js/lenis.min.js"></script>
-<script src="js/kit.js?v=4"></script>
-<script src="app.js"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

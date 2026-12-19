@@ -1,26 +1,26 @@
-Фото: CC0 / public domain (StockSnap). Атрибуция не требуется.
+INK HOLE — демо-проект студии noise. Компания вымышленная.
 
-p11.webp  Hand Glove — Allef Vinicius (stocksnap, cc0) https://stocksnap.io/photo/hand-glove-TDLHEX7SWH
-p10.webp  Hand Arm (stocksnap, cc0) https://stocksnap.io/photo/hand-arm-6C3NZXSDFF
-p13.webp  People Male (stocksnap, cc0) https://stocksnap.io/photo/people-male-9EA07O4N2U
-p14.webp  People Man (stocksnap, cc0) https://stocksnap.io/photo/people-man-IHZHA4XRZV
-p15.webp  People Man (stocksnap, cc0) https://stocksnap.io/photo/people-man-I8SQCAO749
-p16.webp  Body Skin (stocksnap, cc0) https://stocksnap.io/photo/body-skin-CJ2PDI26DF
-p17.webp  People Girl (stocksnap, cc0) https://stocksnap.io/photo/people-girl-2CKEJKBGHZ
-p3.webp  Tattoo Ink — Little Visuals (stocksnap, cc0) https://stocksnap.io/photo/tattoo-ink-6D408625FE
-p9.webp  Artist Tattoo — Candace McDaniel (stocksnap, cc0) https://stocksnap.io/photo/artist-tattoo-SSTCSTBF7R
+Фото: StockSnap, CC0 / public domain. Атрибуция не требуется.
+p11.webp  Hand Glove — Allef Vinicius — https://stocksnap.io/photo/hand-glove-TDLHEX7SWH
+p13.webp  People Male — https://stocksnap.io/photo/people-male-9EA07O4N2U
+p14.webp  People Man — https://stocksnap.io/photo/people-man-IHZHA4XRZV
+p15.webp  People Man — https://stocksnap.io/photo/people-man-I8SQCAO749
+p16.webp  Body Skin — https://stocksnap.io/photo/body-skin-CJ2PDI26DF
+p17.webp  People Girl — https://stocksnap.io/photo/people-girl-2CKEJKBGHZ
+p3.webp   Tattoo Ink — Little Visuals — https://stocksnap.io/photo/tattoo-ink-6D408625FE
 
-
-Флэш-эскизы (img/flash): rawpixel, CC0 / public domain
-f01.webp  Swallow bird drawing, animal vintage — https://www.rawpixel.com/image/6303796/psd-sticker-vintage-public-domain
-f02.webp  Red rose png sticker, flower — https://www.rawpixel.com/image/6288333/png-flower-sticker
-f03.webp  Tribal tattoo png sticker, abstract — https://www.rawpixel.com/image/6479715/png-sticker-public-domain
-f04.webp  Crossbones skull png sticker, black — https://www.rawpixel.com/image/6759841/png-sticker-public-domain
-f05.webp  Octopus sea animal illustration — https://www.rawpixel.com/image/6558822/image-vintage-public-domain-ocean
-f06.webp  Tribal tattoo png sticker, abstract — https://www.rawpixel.com/image/6429878/png-sticker-public-domain
-f07.webp  Sugar skull png sticker, Day — https://www.rawpixel.com/image/6442246/png-sticker-art
-f08.webp  Vintage palm png sticker, hand — https://www.rawpixel.com/image/6287900/png-sticker-vintage
-f09.webp  Rose flower png sticker, Valentine's — https://www.rawpixel.com/image/6482095/png-flower-sticker
-f10.webp  Tribal tattoo png sticker, abstract — https://www.rawpixel.com/image/6479606/png-sticker-public-domain
-f11.webp  Star emblem png sticker, crown — https://www.rawpixel.com/image/6288143/png-sticker-vintage
-f12.webp  Swallow bird clipart, animal illustration — https://www.rawpixel.com/image/6510281/vector-sticker-public-domain-collage
+Флэш-эскизы: rawpixel, CC0 / public domain. Для сайта переведены в маски:
+fNNs.webp — контур («переводка»), fNNm.webp — заливка («набито»).
+Ласточка на первом экране — вектор, обведённый из f12.
+f01  Swallow bird drawing, animal vintage — https://www.rawpixel.com/image/6303796/psd-sticker-vintage-public-domain
+f02  Red rose png sticker, flower — https://www.rawpixel.com/image/6288333/png-flower-sticker
+f03  Tribal tattoo png sticker, abstract — https://www.rawpixel.com/image/6479715/png-sticker-public-domain
+f04  Crossbones skull png sticker, black — https://www.rawpixel.com/image/6759841/png-sticker-public-domain
+f05  Octopus sea animal illustration — https://www.rawpixel.com/image/6558822/image-vintage-public-domain-ocean
+f06  Tribal tattoo png sticker, abstract — https://www.rawpixel.com/image/6429878/png-sticker-public-domain
+f07  Sugar skull png sticker, Day — https://www.rawpixel.com/image/6442246/png-sticker-art
+f08  Vintage palm png sticker, hand — https://www.rawpixel.com/image/6287900/png-sticker-vintage
+f09  Rose flower png sticker, Valentine's — https://www.rawpixel.com/image/6482095/png-flower-sticker
+f10  Tribal tattoo png sticker, abstract — https://www.rawpixel.com/image/6479606/png-sticker-public-domain
+f11  Star emblem png sticker, crown — https://www.rawpixel.com/image/6288143/png-sticker-vintage
+f12  Swallow bird clipart, animal illustration — https://www.rawpixel.com/image/6510281/vector-sticker-public-domain-collage
